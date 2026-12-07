@@ -1,0 +1,9 @@
+[package]
+name = "linkbudget"
+version = "0.2.0"
+edition = "2021"
+description = "Optical link budget component: EWC Space Delta-V, Software for Space series"
+publish = false
+license = "Apache-2.0"
+
+[dependencies]
