@@ -1,0 +1,9 @@
+[package]
+name = "meshquery"
+version = "0.1.0"
+edition = "2021"
+description = "Federated query planner: EWC Space Delta-V, Software for Space series"
+publish = false
+license = "Apache-2.0"
+
+[dependencies]
