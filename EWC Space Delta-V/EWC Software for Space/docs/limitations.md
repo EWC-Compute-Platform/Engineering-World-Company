@@ -9,3 +9,19 @@
 - No refraction, clouds, aircraft boundary layer, acquisition or tracking dynamics.
 - The sweep samples three points per input. Its closing share is not a probability.
   Where an input has equal bounds, as in the vacuum case, grid cases repeat.
+
+# Limitations: meshquery
+
+- Educational engineering model over synthetic data. It needs expert review and testing before
+  any real use, and carries no warranty.
+- It is not a model of Project Hydra or of any vendor's software. Every latency, failure rate,
+  marking and record is invented.
+- Access control uses two attributes (clearance level and coalition tag). There is no
+  cryptography, no identity federation, no session persistence and no audit log.
+- Replies carry no count of withheld records. A real system also has to close timing and
+  size side channels; here the local query time is a fixed number per node.
+- Links fail independently with one probability. There is no queueing, congestion, retry,
+  hedging or partial-result streaming.
+- Mesh routing assumes that any node relays at no cost and that path latency is the sum of
+  its links.
+- The query language is one optional filter (the kind of record).
