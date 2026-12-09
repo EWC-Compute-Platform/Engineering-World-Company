@@ -22,9 +22,8 @@ Run each tool by naming its crate:
     cargo run --release -p meshquery -- curve-failure --deadline-ms 1000 --steps 9
     cargo run --release -p meshquery -- curve-deadline --p 0.3 --from-ms 200 --to-ms 1600 --steps 7
 
-Notebooks (Python, for Google Colab) sit in the `Issue 31` folder next to this one. Part I: `EWC_SpaceDeltaV_Issue031a_LinkBudget.ipynb`, an independent Python implementation of `linkbudget` that checks its numbers against the Rust output.
+Notebooks (Python, for Google Colab) sit in the `Issue 31` folder next to this one. Part I: `EWC_SpaceDeltaV_Issue031a_LinkBudget.ipynb`, an independent Python implementation of `linkbudget` that checks its numbers against the Rust output. Part II: `EWC_SpaceDeltaV_Issue031b_Calculations_and_Meshquery.ipynb`, the Part II physics calculations, a record-level Python port of `meshquery` that reproduces the Rust output, and the calculated figures.
 
 No third-party dependencies. Read `docs/limitations.md` before using any number.
 Status: experimental. Licensed under the Apache License 2.0; see `LICENSE`.
-
 
