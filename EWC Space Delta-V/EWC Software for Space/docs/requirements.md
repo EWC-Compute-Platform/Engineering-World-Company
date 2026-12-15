@@ -27,3 +27,23 @@ These are EWC's own requirements for this component. They are not any programme'
 | MQ-006 | The same seed gives the same result | `mq006_*` |
 | MQ-007 | A partial answer says it is partial and reports its coverage | `mq007_*` |
 | MQ-008 | Simulated coverage matches a closed form for direct routing | `mq008_*` |
+
+# Requirements: flightguard 0.1
+
+These are EWC's own requirements for this component. They are not any company's.
+
+| ID | Requirement | Verified by |
+|---|---|---|
+| SD-001 | A returned design covers its electrical loads | `sd001_*` |
+| SD-002 | The fast search gives the same best mass as checking every combination | `sd002_*` |
+| SD-003 | The same input gives the same design | `sd003_*` |
+| SD-004 | A budget that cannot close returns no design | `sd004_*` |
+| CM-001 | Identifiers outside their bit fields cannot be constructed | `cm001_*` |
+| CM-002 | Header fields sit at the bit positions of CCSDS 232.0-B | `cm002_*` |
+| CM-003 | A frame for another spacecraft is rejected | `cm003_*` |
+| CM-004 | A pre-flight check compares ground and flight addressing end to end | `cm004_*` |
+| CM-005 | A frame with any single bit flipped is rejected | `cm005_*` |
+| RA-001 | With a correct vehicle model, no advisor output takes the vehicle past the margin | `ra001_*` |
+| RA-002 | The unguarded advisor does pass the boundary, so the test can fail | `ra002_*` |
+| RA-003 | A wrong braking value defeats the monitor, and the test shows it | `ra003_*` |
+| RA-004 | The stopping distance includes the effect of acting once per period | `ra004_*` |
