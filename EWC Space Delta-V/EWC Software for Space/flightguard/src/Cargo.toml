@@ -1,0 +1,9 @@
+[package]
+name = "flightguard"
+version = "0.1.0"
+edition = "2021"
+description = "Design search, command addressing and run-time assurance: EWC Space Delta-V, Software for Space series"
+publish = false
+license = "Apache-2.0"
+
+[dependencies]
