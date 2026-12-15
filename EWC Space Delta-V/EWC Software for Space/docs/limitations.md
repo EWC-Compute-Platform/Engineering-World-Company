@@ -25,3 +25,15 @@
 - Mesh routing assumes that any node relays at no cost and that path latency is the sum of
   its links.
 - The query language is one optional filter (the kind of record).
+
+# Limitations: flightguard
+
+- Educational code with invented data. It needs expert review and testing before any real use,
+  and carries no warranty. It describes no company's software or spacecraft.
+- Design search: two budgets (mass and power) and one propellant relation. No thermal,
+  structural, pointing, data-rate or schedule constraints. More budgets make the fronts grow.
+- Command: the primary header and check field only. No segment or packet layers, no
+  authentication, no encryption and no retransmission protocol. A real receiver also checks
+  version, flags and virtual channel.
+- Monitor: one dimension, perfect sensing, no delay, a fixed braking value. The advisor is a
+  scripted stand-in and contains no learned model. RA-001 is a randomised test, not a proof.
