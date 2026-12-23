@@ -1,0 +1,15 @@
+   Compiling mercury_unmixing v0.1.0 (/home/claude/issue030/mercury_unmixing_cargo)
+    Finished `release` profile [optimized] target(s) in 0.87s
+     Running unittests src/main.rs (target/release/deps/mercury_unmixing-1b7f0889b6906acc)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/selftest.rs (target/release/deps/selftest-6494f320143f9d13)
+
+running 1 test
+test program_self_test_passes_and_output_matches_article ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.14s
+

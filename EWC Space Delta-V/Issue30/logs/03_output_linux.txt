@@ -1,0 +1,8 @@
+self-test passed (noiseless recovery < 1e-5)
+
+configuration                       cond(A)   RMS error in percentage points: plagioclase / pyroxene / olivine / glass / graphite
+VNIR only (SIMBIO-SYS-like)           1.250e2    5.01 /  8.21 /  9.73 /  9.62 /  3.20
+MIR only (MERTIS-like)                2.050e2    5.49 /  3.67 /  2.14 /  5.73 /  2.56
+XRF ratios only (MIXS-like)    rank-deficient   55.00 / 18.00 / 12.00 / 10.00 / 95.00
+VNIR + MIR                            1.233e2    2.22 /  3.38 /  1.97 /  3.78 /  1.64
+VNIR + MIR + XRF                      1.013e2    1.45 /  2.15 /  1.53 /  3.30 /  1.41

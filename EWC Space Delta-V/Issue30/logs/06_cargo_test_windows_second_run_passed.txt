@@ -1,0 +1,14 @@
+   Compiling mercury_unmixing v0.1.0 (C:\Users\Utilizador\Engineering-World-Company\EWC Space Delta-V\Issue30)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 3.32s
+     Running unittests src\main.rs (target\debug\deps\mercury_unmixing-50cc87a16dd475d6.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\selftest.rs (target\debug\deps\selftest-4e338ad32a3903c5.exe)
+
+running 1 test
+test program_self_test_passes_and_output_matches_article ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.68s
